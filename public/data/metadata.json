@@ -1,0 +1,17 @@
+{
+  "repoOwner": "PostHog",
+  "repoName": "posthog",
+  "fetchedAt": "2026-05-13T05:29:37.767Z",
+  "dateRange": {
+    "from": "2026-02-12T05:29:37.767Z",
+    "to": "2026-05-13T05:29:37.767Z"
+  },
+  "totalPRs": 1024,
+  "totalEngineers": 132,
+  "excludedBots": [
+    "github-actions",
+    "app/posthog-js-upgrader",
+    "app/wiz-7ad640923b"
+  ],
+  "dryRun": false
+}
