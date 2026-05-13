@@ -45,6 +45,12 @@ export default function RootLayout({
                   Rankings
                 </Link>
                 <Link
+                  href="/explore"
+                  className="rounded-md px-3 py-1.5 text-sm text-muted hover:text-foreground hover:bg-card transition-colors"
+                >
+                  Explore
+                </Link>
+                <Link
                   href="/compare"
                   className="rounded-md px-3 py-1.5 text-sm text-muted hover:text-foreground hover:bg-card transition-colors"
                 >

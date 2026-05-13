@@ -1,6 +1,13 @@
 import type { EngineerData, NormalizedComment, NormalizedReview } from '../types/normalized';
 import type { DimensionScore, EvidenceItem } from '../types/scoring';
 
+export const COLLABORATION_WEIGHTS = {
+  commentsOnOthers: 0.30,
+  issueParticipation: 0.20,
+  reciprocity: 0.25,
+  uniqueCollaborators: 0.25,
+} as const;
+
 /**
  * Collect unique authors from comments that are NOT the engineer themselves.
  */

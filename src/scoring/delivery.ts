@@ -1,6 +1,14 @@
 import type { EngineerData, NormalizedPR } from '../types/normalized';
 import type { DimensionScore, EvidenceItem } from '../types/scoring';
 
+export const DELIVERY_WEIGHTS = {
+  mergeCount: 0.30,
+  sizeDistribution: 0.20,
+  mergeRate: 0.20,
+  linesChanged: 0.15,
+  issueClosing: 0.15,
+} as const;
+
 /**
  * Recency weight: more recent PRs contribute more.
  * Uses a linear decay from 1.0 (most recent) to 0.5 (oldest).

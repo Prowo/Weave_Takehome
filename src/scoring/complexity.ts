@@ -1,6 +1,15 @@
 import type { EngineerData, NormalizedPR } from '../types/normalized';
 import type { DimensionScore, EvidenceItem } from '../types/scoring';
 
+export const COMPLEXITY_WEIGHTS = {
+  avgFilesChanged: 0.20,
+  avgLinesChanged: 0.20,
+  coreLogic: 0.20,
+  meaningfulChanges: 0.15,
+  distinctScopes: 0.10,
+  multiDomain: 0.15,
+} as const;
+
 /**
  * Core logic file extensions that represent meaningful code changes.
  */

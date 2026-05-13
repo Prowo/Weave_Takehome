@@ -1,3 +1,29 @@
+'use client';
+
+import { DIMENSION_WEIGHTS, DIMENSIONS } from '@/scoring/aggregate';
+import { DELIVERY_WEIGHTS } from '@/scoring/delivery';
+import { REVIEW_WEIGHTS } from '@/scoring/review';
+import { OWNERSHIP_WEIGHTS } from '@/scoring/ownership';
+import { COLLABORATION_WEIGHTS } from '@/scoring/collaboration';
+import { COMPLEXITY_WEIGHTS } from '@/scoring/complexity';
+import type { DimensionName } from '@/types/scoring';
+
+const subMetrics: Record<DimensionName, { weights: Record<string, number>; label: string }> = {
+  delivery: { weights: DELIVERY_WEIGHTS as unknown as Record<string, number>, label: 'Delivery' },
+  review: { weights: REVIEW_WEIGHTS as unknown as Record<string, number>, label: 'Review' },
+  ownership: { weights: OWNERSHIP_WEIGHTS as unknown as Record<string, number>, label: 'Ownership' },
+  collaboration: { weights: COLLABORATION_WEIGHTS as unknown as Record<string, number>, label: 'Collaboration' },
+  complexity: { weights: COMPLEXITY_WEIGHTS as unknown as Record<string, number>, label: 'Complexity' },
+};
+
+function formatWeight(w: number): string {
+  return `${Math.round(w * 100)}%`;
+}
+
+function humanize(key: string): string {
+  return key.replace(/([A-Z])/g, ' $1').replace(/^./, (s) => s.toUpperCase());
+}
+
 export default function MethodologyPanel() {
   return (
     <div className="space-y-8 text-sm leading-relaxed text-slate-300">
@@ -48,6 +74,70 @@ export default function MethodologyPanel() {
       </section>
 
       <section>
+        <h2 className="text-lg font-semibold text-foreground mb-3">Scoring Weights &amp; Formulas</h2>
+        <p className="mb-4">
+          Each engineer&apos;s impact score is a <strong className="text-foreground">weighted sum of five dimension scores</strong>, multiplied by a confidence multiplier:
+        </p>
+        <div className="rounded-lg border border-accent/30 bg-accent/5 p-4 mb-4 font-mono text-xs text-slate-300">
+          <div className="mb-1 text-accent">Composite Formula:</div>
+          <div className="ml-2">
+            rawScore = {DIMENSIONS.map(d => `${formatWeight(DIMENSION_WEIGHTS[d])} x ${d}`).join(' + ')}
+          </div>
+          <div className="ml-2 mt-1">
+            displayScore = rawScore x confidenceMultiplier
+          </div>
+        </div>
+
+        <h3 className="font-medium text-foreground mb-2">Dimension Weights</h3>
+        <div className="rounded-lg border border-border overflow-hidden mb-4">
+          <table className="w-full text-sm">
+            <thead>
+              <tr className="bg-card border-b border-border">
+                <th className="px-4 py-2 text-left text-xs font-medium text-muted uppercase">Dimension</th>
+                <th className="px-4 py-2 text-left text-xs font-medium text-muted uppercase">Weight</th>
+                <th className="px-4 py-2 text-left text-xs font-medium text-muted uppercase">Role</th>
+              </tr>
+            </thead>
+            <tbody>
+              {DIMENSIONS.map((dim) => (
+                <tr key={dim} className="border-b border-border/50 last:border-b-0">
+                  <td className="px-4 py-2 capitalize font-medium text-foreground">{dim}</td>
+                  <td className="px-4 py-2 font-mono text-accent">{formatWeight(DIMENSION_WEIGHTS[dim])}</td>
+                  <td className="px-4 py-2 text-muted">
+                    {dim === 'delivery' && 'Primary driver — code output quality'}
+                    {dim === 'review' && 'Peer engagement quality'}
+                    {dim === 'ownership' && 'Domain stewardship breadth'}
+                    {dim === 'collaboration' && 'Team amplification'}
+                    {dim === 'complexity' && 'Technical difficulty of work'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="font-medium text-foreground mb-2">Sub-Metric Breakdown</h3>
+        <div className="space-y-3">
+          {DIMENSIONS.map((dim) => {
+            const meta = subMetrics[dim];
+            return (
+              <div key={dim} className="rounded-lg border border-border bg-card p-3">
+                <div className="font-medium text-accent mb-2 capitalize">{meta.label}</div>
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-1">
+                  {Object.entries(meta.weights).map(([key, weight]) => (
+                    <div key={key} className="flex items-center gap-2 text-xs">
+                      <span className="text-muted">{humanize(key)}</span>
+                      <span className="font-mono text-foreground">{formatWeight(weight)}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      <section>
         <h2 className="text-lg font-semibold text-foreground mb-3">Anti-Gaming Measures</h2>
         <p>
           The scoring system applies penalties for patterns that inflate raw metrics without adding value:
@@ -76,20 +166,17 @@ export default function MethodologyPanel() {
         <ul className="mt-2 space-y-2 list-none">
           <li className="flex items-start gap-2">
             <span className="mt-1 h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0" />
-            <span><strong className="text-emerald-400">High confidence:</strong> Sufficient data points across multiple areas to trust the score</span>
+            <span><strong className="text-emerald-400">High confidence (multiplier 1.0x):</strong> Overall confidence &gt; 0.7 — sufficient data points across multiple areas</span>
           </li>
           <li className="flex items-start gap-2">
             <span className="mt-1 h-1.5 w-1.5 rounded-full bg-yellow-400 shrink-0" />
-            <span><strong className="text-yellow-400">Medium confidence:</strong> Moderate data; scores may shift with additional contributions</span>
+            <span><strong className="text-yellow-400">Medium confidence (multiplier 0.9x):</strong> Overall confidence 0.4–0.7 — moderate data; scores may shift</span>
           </li>
           <li className="flex items-start gap-2">
             <span className="mt-1 h-1.5 w-1.5 rounded-full bg-red-400 shrink-0" />
-            <span><strong className="text-red-400">Low confidence:</strong> Very limited data; treat scores as preliminary and do not compare against high-confidence engineers</span>
+            <span><strong className="text-red-400">Low confidence (multiplier 0.75x):</strong> Overall confidence &lt; 0.4 — very limited data; treat as preliminary</span>
           </li>
         </ul>
-        <p className="mt-2">
-          Confidence is calculated based on the volume of data (PRs, reviews, areas touched), the recency of activity, and the breadth of contribution areas.
-        </p>
       </section>
 
       <section>

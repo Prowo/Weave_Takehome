@@ -24,7 +24,6 @@ const dimensionLabels: Record<DimensionName, string> = {
 const dimensionKeys: DimensionName[] = ['delivery', 'review', 'ownership', 'collaboration', 'complexity'];
 
 function ComparisonBar({ scoreA, scoreB, label }: { scoreA: number; scoreB: number; label: string }) {
-  const maxScore = Math.max(scoreA, scoreB, 1);
   const winner = scoreA > scoreB ? 'a' : scoreB > scoreA ? 'b' : 'tie';
 
   return (
@@ -34,18 +33,18 @@ function ComparisonBar({ scoreA, scoreB, label }: { scoreA: number; scoreB: numb
         <div className="flex-1 flex justify-end">
           <div
             className={`h-2.5 rounded-l-full ${winner === 'a' ? 'bg-accent' : 'bg-border'}`}
-            style={{ width: `${(scoreA / maxScore) * 100}%`, maxWidth: '100%' }}
+            style={{ width: `${scoreA}%`, maxWidth: '100%' }}
           />
         </div>
         <div className="flex items-center gap-1.5 w-16 justify-center shrink-0">
-          <span className={`text-xs font-mono ${winner === 'a' ? 'text-accent font-semibold' : 'text-muted'}`}>{scoreA}</span>
+          <span className={`text-xs font-mono ${winner === 'a' ? 'text-accent font-semibold' : 'text-muted'}`}>{scoreA.toFixed(0)}</span>
           <span className="text-xs text-muted">vs</span>
-          <span className={`text-xs font-mono ${winner === 'b' ? 'text-accent font-semibold' : 'text-muted'}`}>{scoreB}</span>
+          <span className={`text-xs font-mono ${winner === 'b' ? 'text-accent font-semibold' : 'text-muted'}`}>{scoreB.toFixed(0)}</span>
         </div>
         <div className="flex-1 flex justify-start">
           <div
             className={`h-2.5 rounded-r-full ${winner === 'b' ? 'bg-orange-500' : 'bg-border'}`}
-            style={{ width: `${(scoreB / maxScore) * 100}%`, maxWidth: '100%' }}
+            style={{ width: `${scoreB}%`, maxWidth: '100%' }}
           />
         </div>
       </div>
@@ -54,20 +53,23 @@ function ComparisonBar({ scoreA, scoreB, label }: { scoreA: number; scoreB: numb
 }
 
 export default function ComparisonGrid({ engineerA, engineerB }: ComparisonGridProps) {
+  const avatarA = engineerA.avatarUrl || `https://github.com/${engineerA.login}.png?size=112`;
+  const avatarB = engineerB.avatarUrl || `https://github.com/${engineerB.login}.png?size=112`;
+
   return (
     <div className="space-y-6">
       {/* Header cards */}
       <div className="grid grid-cols-2 gap-4">
         <div className="text-center">
           <div className="flex flex-col items-center gap-2">
-            <Image src={engineerA.avatarUrl} alt={engineerA.login} width={56} height={56} className="rounded-full" />
+            <Image src={avatarA} alt={engineerA.login} width={56} height={56} className="rounded-full" />
             <span className="font-semibold text-foreground">{engineerA.login}</span>
             <ConfidenceBadge label={engineerA.confidenceLabel} confidence={engineerA.overallConfidence} size="md" />
           </div>
         </div>
         <div className="text-center">
           <div className="flex flex-col items-center gap-2">
-            <Image src={engineerB.avatarUrl} alt={engineerB.login} width={56} height={56} className="rounded-full" />
+            <Image src={avatarB} alt={engineerB.login} width={56} height={56} className="rounded-full" />
             <span className="font-semibold text-foreground">{engineerB.login}</span>
             <ConfidenceBadge label={engineerB.confidenceLabel} confidence={engineerB.overallConfidence} size="md" />
           </div>

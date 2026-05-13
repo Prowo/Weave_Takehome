@@ -110,28 +110,28 @@ function generateCaveats(
 ): string[] {
   const caveats: string[] = [];
 
+  // Anti-gaming penalties (lowered threshold to 0.02 so minor penalties surface)
+  if (score.antiGamingPenalty.totalPenalty > 0.02) {
+    for (const detail of score.antiGamingPenalty.details) {
+      caveats.push(detail);
+    }
+  }
+
   // Low confidence dimensions
   const lowConfidenceDims = DIMENSIONS.filter(
-    d => score.dimensions[d].confidence < 0.4,
+    d => score.dimensions[d].confidence < 0.5,
   );
   if (lowConfidenceDims.length > 0) {
     const labels = lowConfidenceDims.map(d => DIMENSION_LABELS[d]).join(', ');
     caveats.push(
-      `Low confidence in: ${labels}. Scores for these dimensions may not reflect true impact due to limited data.`,
-    );
-  }
-
-  // Anti-gaming penalties
-  if (score.antiGamingPenalty.totalPenalty > 0.1) {
-    caveats.push(
-      `Anti-gaming penalty applied (${Math.round(score.antiGamingPenalty.totalPenalty * 100)}% reduction): ${score.antiGamingPenalty.details.join('; ')}`,
+      `Lower confidence in: ${labels} — limited data for these dimensions.`,
     );
   }
 
   // Overall low confidence
-  if (score.overallConfidence < 0.4) {
+  if (score.overallConfidence < 0.5) {
     caveats.push(
-      `Overall confidence is low (${Math.round(score.overallConfidence * 100)}%). Consider this score preliminary -- more data will improve accuracy.`,
+      `Overall confidence is ${Math.round(score.overallConfidence * 100)}%. This score is based on limited activity — treat as preliminary.`,
     );
   }
 
@@ -139,19 +139,21 @@ function generateCaveats(
   const mergedPRs = engineer.pullRequests.filter(p => p.state === 'merged').length;
   if (mergedPRs < 3) {
     caveats.push(
-      `Limited data: only ${mergedPRs} merged PRs found. Scores become more reliable with 10+ PRs.`,
+      `Only ${mergedPRs} merged PRs in this period. Scores become more reliable with more contributions.`,
     );
   }
 
   // No reviews given
   const reviewsGiven = engineer.reviewsGiven.filter(r => !r.isBot).length;
   if (reviewsGiven === 0) {
-    caveats.push('No code reviews recorded. Review contributions are a key part of engineering impact.');
+    caveats.push('No code reviews recorded — review contributions are not reflected in this score.');
   }
 
-  // If no caveats, add a positive note
-  if (caveats.length === 0) {
-    caveats.push('No significant caveats. Scores are based on sufficient data with no major penalties detected.');
+  // Narrow scope
+  const dirs = new Set<string>();
+  engineer.pullRequests.forEach(pr => pr.files.forEach(f => { if (f.directory) dirs.add(f.directory); }));
+  if (dirs.size === 1) {
+    caveats.push(`All work is in a single directory (${[...dirs][0]}). Breadth of ownership score may be limited.`);
   }
 
   return caveats;

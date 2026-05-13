@@ -9,7 +9,7 @@ import { calculateAntiGamingPenalties } from './anti-gaming';
 import { calculateConfidence } from './confidence';
 
 /** Dimension weights for the composite score. */
-const DIMENSION_WEIGHTS: Record<DimensionName, number> = {
+export const DIMENSION_WEIGHTS: Record<DimensionName, number> = {
   delivery: 0.30,
   review: 0.20,
   ownership: 0.15,
@@ -18,7 +18,7 @@ const DIMENSION_WEIGHTS: Record<DimensionName, number> = {
 };
 
 /** All dimension names in a fixed order. */
-const DIMENSIONS: DimensionName[] = [
+export const DIMENSIONS: DimensionName[] = [
   'delivery', 'review', 'ownership', 'collaboration', 'complexity',
 ];
 

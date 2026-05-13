@@ -1,6 +1,14 @@
 import type { EngineerData, NormalizedPR } from '../types/normalized';
 import type { DimensionScore, EvidenceItem } from '../types/scoring';
 
+export const OWNERSHIP_WEIGHTS = {
+  ownershipProfile: 0.30,
+  scope: 0.20,
+  diversity: 0.20,
+  depth: 0.15,
+  issues: 0.15,
+} as const;
+
 /**
  * Extract top-level directory from a file path.
  * e.g. "src/components/Button.tsx" -> "src"

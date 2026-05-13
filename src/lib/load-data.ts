@@ -1,6 +1,13 @@
 import fs from 'fs';
 import path from 'path';
 import type { DashboardData } from '@/types/dashboard';
+import type { EngineerData, NormalizedPR, NormalizedIssue } from '@/types/normalized';
+
+export interface NormalizedData {
+  engineers: EngineerData[];
+  prs: NormalizedPR[];
+  issues: NormalizedIssue[];
+}
 
 const dataFilePath = path.join(process.cwd(), 'public', 'data', 'engineers.json');
 
@@ -36,4 +43,30 @@ export function getEngineerByLogin(login: string) {
 
 export function getEngineerLogins(): string[] {
   return dashboardData.engineers.map((e) => e.login);
+}
+
+const normalizedFilePath = path.join(process.cwd(), 'public', 'data', 'normalized.json');
+
+let cachedNormalizedData: NormalizedData | null = null;
+
+export function getNormalizedData(): NormalizedData {
+  if (cachedNormalizedData) return cachedNormalizedData;
+
+  try {
+    const raw = fs.readFileSync(normalizedFilePath, 'utf-8');
+    const parsed = JSON.parse(raw);
+    cachedNormalizedData = {
+      engineers: parsed.engineers ?? [],
+      prs: parsed.prs ?? [],
+      issues: parsed.issues ?? [],
+    };
+    return cachedNormalizedData;
+  } catch {
+    cachedNormalizedData = {
+      engineers: [],
+      prs: [],
+      issues: [],
+    };
+    return cachedNormalizedData;
+  }
 }

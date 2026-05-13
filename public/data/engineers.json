@@ -232,7 +232,9 @@
         "Code Review Quality (59/100): APPROVED review with 60 words on PR #49232"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "2 of 44 PRs are tiny changes (<=10 lines, <=2 files): 5% penalty weight",
+        "17 of 69 reviews are generic (APPROVED with <5 words): 25% penalty weight",
+        "Total anti-gaming penalty: 6% reduction applied to dimension scores"
       ],
       "rank": 1,
       "avatarUrl": "",
@@ -483,7 +485,10 @@
         "Code Review Quality (66/100): COMMENTED review with 561 words on PR #57179"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "2 of 43 PRs appear automated (bot-authored, dependency bumps, auto-formatting): 5% penalty weight",
+        "7 of 43 PRs are tiny changes (<=10 lines, <=2 files): 16% penalty weight",
+        "18 of 184 reviews are generic (APPROVED with <5 words): 10% penalty weight",
+        "Total anti-gaming penalty: 9% reduction applied to dimension scores"
       ],
       "rank": 2,
       "avatarUrl": "",
@@ -730,7 +735,9 @@
         "Code Delivery (65/100): Merged PR: chore(flags): rust-jumphost claim-from-pool shim over toolbox.py (1710 lines, 7 files)"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "3 of 27 PRs are tiny changes (<=10 lines, <=2 files): 11% penalty weight",
+        "3 of 57 reviews are generic (APPROVED with <5 words): 5% penalty weight",
+        "Total anti-gaming penalty: 4% reduction applied to dimension scores"
       ],
       "rank": 3,
       "avatarUrl": "",
@@ -978,7 +985,10 @@
         "Code Review Quality (53/100): Total reviews given: 74 (23 approved, 0 changes requested, 51 commented)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (12% reduction): 1 of 38 PRs appear automated (bot-authored, dependency bumps, auto-formatting): 3% penalty weight; 5 of 38 PRs are tiny changes (<=10 lines, <=2 files): 13% penalty weight; 23 of 74 reviews are generic (APPROVED with <5 words): 31% penalty weight; Total anti-gaming penalty: 11% reduction applied to dimension scores"
+        "1 of 38 PRs appear automated (bot-authored, dependency bumps, auto-formatting): 3% penalty weight",
+        "5 of 38 PRs are tiny changes (<=10 lines, <=2 files): 13% penalty weight",
+        "23 of 74 reviews are generic (APPROVED with <5 words): 31% penalty weight",
+        "Total anti-gaming penalty: 11% reduction applied to dimension scores"
       ],
       "rank": 4,
       "avatarUrl": "",
@@ -1225,7 +1235,9 @@
         "Code Delivery (51/100): Merged PR: feat(mcp): add cohort CRUD tools to MCP server (2227 lines, 29 files)"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "1 of 12 PRs are tiny changes (<=10 lines, <=2 files): 8% penalty weight",
+        "11 of 39 reviews are generic (APPROVED with <5 words): 28% penalty weight",
+        "Total anti-gaming penalty: 8% reduction applied to dimension scores"
       ],
       "rank": 5,
       "avatarUrl": "",
@@ -1472,7 +1484,9 @@
         "Technical Complexity (44/100): Complex PR: feat(devex): upgrade openapi spec to 3.1 and orval to 8.9.1 (249 files, 79027 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (17% reduction): 3 of 32 PRs are tiny changes (<=10 lines, <=2 files): 9% penalty weight; 19 of 26 reviews are generic (APPROVED with <5 words): 73% penalty weight; Total anti-gaming penalty: 17% reduction applied to dimension scores"
+        "3 of 32 PRs are tiny changes (<=10 lines, <=2 files): 9% penalty weight",
+        "19 of 26 reviews are generic (APPROVED with <5 words): 73% penalty weight",
+        "Total anti-gaming penalty: 17% reduction applied to dimension scores"
       ],
       "rank": 6,
       "avatarUrl": "",
@@ -1718,7 +1732,8 @@
         "Code Review Quality (47/100): COMMENTED review with 217 words on PR #56755"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "15 of 30 reviews are generic (APPROVED with <5 words): 50% penalty weight",
+        "Total anti-gaming penalty: 10% reduction applied to dimension scores"
       ],
       "rank": 7,
       "avatarUrl": "",
@@ -1966,7 +1981,9 @@
         "Technical Complexity (46/100): Complex PR: chore(mcp): migrate MCP apps UI from Mosaic to Quill (100 files, 5543 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (12% reduction): 2 of 14 PRs are tiny changes (<=10 lines, <=2 files): 14% penalty weight; 10 of 25 reviews are generic (APPROVED with <5 words): 40% penalty weight; Total anti-gaming penalty: 12% reduction applied to dimension scores"
+        "2 of 14 PRs are tiny changes (<=10 lines, <=2 files): 14% penalty weight",
+        "10 of 25 reviews are generic (APPROVED with <5 words): 40% penalty weight",
+        "Total anti-gaming penalty: 12% reduction applied to dimension scores"
       ],
       "rank": 8,
       "avatarUrl": "",
@@ -2216,7 +2233,9 @@
         "Technical Complexity (39/100): Complex PR: perf(hogql): cache parsed ASTs with separate built-in / user buckets (6 files, 612 lines)"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "1 of 22 PRs are tiny changes (<=10 lines, <=2 files): 5% penalty weight",
+        "4 of 12 reviews are generic (APPROVED with <5 words): 33% penalty weight",
+        "Total anti-gaming penalty: 8% reduction applied to dimension scores"
       ],
       "rank": 9,
       "avatarUrl": "",
@@ -2466,7 +2485,9 @@
         "Code Review Quality (46/100): Total reviews given: 33 (13 approved, 0 changes requested, 20 commented)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (14% reduction): 3 of 16 PRs are tiny changes (<=10 lines, <=2 files): 19% penalty weight; 13 of 33 reviews are generic (APPROVED with <5 words): 39% penalty weight; Total anti-gaming penalty: 14% reduction applied to dimension scores"
+        "3 of 16 PRs are tiny changes (<=10 lines, <=2 files): 19% penalty weight",
+        "13 of 33 reviews are generic (APPROVED with <5 words): 39% penalty weight",
+        "Total anti-gaming penalty: 14% reduction applied to dimension scores"
       ],
       "rank": 10,
       "avatarUrl": "",
@@ -2713,7 +2734,9 @@
         "Collaboration (43/100): Collaborated with 30 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (13% reduction): 1 of 12 PRs are tiny changes (<=10 lines, <=2 files): 8% penalty weight; 17 of 32 reviews are generic (APPROVED with <5 words): 53% penalty weight; Total anti-gaming penalty: 13% reduction applied to dimension scores"
+        "1 of 12 PRs are tiny changes (<=10 lines, <=2 files): 8% penalty weight",
+        "17 of 32 reviews are generic (APPROVED with <5 words): 53% penalty weight",
+        "Total anti-gaming penalty: 13% reduction applied to dimension scores"
       ],
       "rank": 11,
       "avatarUrl": "",
@@ -2959,7 +2982,8 @@
         "Collaboration (43/100): Collaborated with 34 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (14% reduction): 23 of 33 reviews are generic (APPROVED with <5 words): 70% penalty weight; Total anti-gaming penalty: 14% reduction applied to dimension scores"
+        "23 of 33 reviews are generic (APPROVED with <5 words): 70% penalty weight",
+        "Total anti-gaming penalty: 14% reduction applied to dimension scores"
       ],
       "rank": 12,
       "avatarUrl": "",
@@ -3206,7 +3230,8 @@
         "Technical Complexity (42/100): Complex PR: feat(surveys): generate ai translation drafts (17 files, 1375 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (12% reduction): 7 of 12 reviews are generic (APPROVED with <5 words): 58% penalty weight; Total anti-gaming penalty: 12% reduction applied to dimension scores"
+        "7 of 12 reviews are generic (APPROVED with <5 words): 58% penalty weight",
+        "Total anti-gaming penalty: 12% reduction applied to dimension scores"
       ],
       "rank": 13,
       "avatarUrl": "",
@@ -3454,7 +3479,9 @@
         "Code Review Quality (45/100): COMMENTED review with 21 words on PR #58039"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "1 of 13 PRs are tiny changes (<=10 lines, <=2 files): 8% penalty weight",
+        "6 of 19 reviews are generic (APPROVED with <5 words): 32% penalty weight",
+        "Total anti-gaming penalty: 9% reduction applied to dimension scores"
       ],
       "rank": 14,
       "avatarUrl": "",
@@ -3701,7 +3728,9 @@
         "Collaboration (40/100): Collaborated with 22 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (20% reduction): 3 of 14 PRs are tiny changes (<=10 lines, <=2 files): 21% penalty weight; 13 of 19 reviews are generic (APPROVED with <5 words): 68% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores"
+        "3 of 14 PRs are tiny changes (<=10 lines, <=2 files): 21% penalty weight",
+        "13 of 19 reviews are generic (APPROVED with <5 words): 68% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores"
       ],
       "rank": 15,
       "avatarUrl": "",
@@ -3948,7 +3977,9 @@
         "Collaboration (40/100): Collaborated with 20 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (19% reduction): 3 of 17 PRs are tiny changes (<=10 lines, <=2 files): 18% penalty weight; 14 of 20 reviews are generic (APPROVED with <5 words): 70% penalty weight; Total anti-gaming penalty: 19% reduction applied to dimension scores"
+        "3 of 17 PRs are tiny changes (<=10 lines, <=2 files): 18% penalty weight",
+        "14 of 20 reviews are generic (APPROVED with <5 words): 70% penalty weight",
+        "Total anti-gaming penalty: 19% reduction applied to dimension scores"
       ],
       "rank": 16,
       "avatarUrl": "",
@@ -4196,7 +4227,8 @@
         "Technical Complexity (49/100): Complex PR: feat(experiments/MCP): Expose pause state to MCP (22 files, 245 lines)"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "1 of 13 PRs are tiny changes (<=10 lines, <=2 files): 8% penalty weight",
+        "Total anti-gaming penalty: 2% reduction applied to dimension scores"
       ],
       "rank": 17,
       "avatarUrl": "",
@@ -4442,7 +4474,8 @@
         "Collaboration (47/100): Collaborated with 8 unique engineers"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "2 of 10 reviews are generic (APPROVED with <5 words): 20% penalty weight",
+        "Total anti-gaming penalty: 4% reduction applied to dimension scores"
       ],
       "rank": 18,
       "avatarUrl": "",
@@ -4689,7 +4722,9 @@
         "Technical Complexity (45/100): Complex PR: chore(devex): Upgrade to Typescript 5.6 (335 files, 30781 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (16% reduction): 1 of 8 PRs are tiny changes (<=10 lines, <=2 files): 13% penalty weight; 20 of 32 reviews are generic (APPROVED with <5 words): 63% penalty weight; Total anti-gaming penalty: 16% reduction applied to dimension scores"
+        "1 of 8 PRs are tiny changes (<=10 lines, <=2 files): 13% penalty weight",
+        "20 of 32 reviews are generic (APPROVED with <5 words): 63% penalty weight",
+        "Total anti-gaming penalty: 16% reduction applied to dimension scores"
       ],
       "rank": 19,
       "avatarUrl": "",
@@ -4936,7 +4971,8 @@
         "Technical Complexity (43/100): Complex PR: feat(activity-logs): add organization-wide activity logs view (18 files, 1045 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (14% reduction): 8 of 11 reviews are generic (APPROVED with <5 words): 73% penalty weight; Total anti-gaming penalty: 15% reduction applied to dimension scores"
+        "8 of 11 reviews are generic (APPROVED with <5 words): 73% penalty weight",
+        "Total anti-gaming penalty: 15% reduction applied to dimension scores"
       ],
       "rank": 20,
       "avatarUrl": "",
@@ -5183,7 +5219,9 @@
         "Technical Complexity (35/100): Complex PR: fix(phai): improve CI evals for SQL and filter generation (9 files, 1272 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (20% reduction): 6 of 28 PRs are tiny changes (<=10 lines, <=2 files): 21% penalty weight; 7 of 10 reviews are generic (APPROVED with <5 words): 70% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores"
+        "6 of 28 PRs are tiny changes (<=10 lines, <=2 files): 21% penalty weight",
+        "7 of 10 reviews are generic (APPROVED with <5 words): 70% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores"
       ],
       "rank": 21,
       "avatarUrl": "",
@@ -5429,7 +5467,8 @@
         "Technical Complexity (42/100): Complex PR: feat(mcp): add query-lifecycle-actors tool (14 files, 2273 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (16% reduction): 9 of 11 reviews are generic (APPROVED with <5 words): 82% penalty weight; Total anti-gaming penalty: 16% reduction applied to dimension scores"
+        "9 of 11 reviews are generic (APPROVED with <5 words): 82% penalty weight",
+        "Total anti-gaming penalty: 16% reduction applied to dimension scores"
       ],
       "rank": 22,
       "avatarUrl": "",
@@ -5676,7 +5715,9 @@
         "Collaboration (40/100): Collaborated with 22 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (20% reduction): 3 of 15 PRs are tiny changes (<=10 lines, <=2 files): 20% penalty weight; 12 of 17 reviews are generic (APPROVED with <5 words): 71% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores"
+        "3 of 15 PRs are tiny changes (<=10 lines, <=2 files): 20% penalty weight",
+        "12 of 17 reviews are generic (APPROVED with <5 words): 71% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores"
       ],
       "rank": 23,
       "avatarUrl": "",
@@ -5923,7 +5964,9 @@
         "Collaboration (40/100): Collaborated with 33 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (20% reduction): 3 of 12 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight; 19 of 31 reviews are generic (APPROVED with <5 words): 61% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores"
+        "3 of 12 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight",
+        "19 of 31 reviews are generic (APPROVED with <5 words): 61% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores"
       ],
       "rank": 24,
       "avatarUrl": "",
@@ -6169,7 +6212,8 @@
         "Code Delivery (46/100): Merged PR: fix(integrations): Let users pick any GitHub org (494 lines, 5 files)"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "4 of 11 reviews are generic (APPROVED with <5 words): 36% penalty weight",
+        "Total anti-gaming penalty: 7% reduction applied to dimension scores"
       ],
       "rank": 25,
       "avatarUrl": "",
@@ -6400,8 +6444,9 @@
         "Technical Complexity (45/100): Complex PR: feat(logs): service rate limiting and sampling (41 files, 2897 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Limited data: only 2 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 46%. This score is based on limited activity — treat as preliminary.",
+        "Only 2 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 26,
       "avatarUrl": "",
@@ -6648,7 +6693,9 @@
         "Collaboration (38/100): Collaborated with 47 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (24% reduction): 6 of 22 PRs are tiny changes (<=10 lines, <=2 files): 27% penalty weight; 29 of 37 reviews are generic (APPROVED with <5 words): 78% penalty weight; Total anti-gaming penalty: 24% reduction applied to dimension scores"
+        "6 of 22 PRs are tiny changes (<=10 lines, <=2 files): 27% penalty weight",
+        "29 of 37 reviews are generic (APPROVED with <5 words): 78% penalty weight",
+        "Total anti-gaming penalty: 24% reduction applied to dimension scores"
       ],
       "rank": 27,
       "avatarUrl": "",
@@ -6877,8 +6924,12 @@
         "Collaboration (41/100): Collaborated with 7 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (11% reduction): 1 of 6 PRs are tiny changes (<=10 lines, <=2 files): 17% penalty weight; 3 of 11 reviews are generic (APPROVED with <5 words): 27% penalty weight; Total anti-gaming penalty: 10% reduction applied to dimension scores"
+        "1 of 6 PRs are tiny changes (<=10 lines, <=2 files): 17% penalty weight",
+        "3 of 11 reviews are generic (APPROVED with <5 words): 27% penalty weight",
+        "Total anti-gaming penalty: 10% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 43%. This score is based on limited activity — treat as preliminary.",
+        "All work is in a single directory (frontend/src). Breadth of ownership score may be limited."
       ],
       "rank": 28,
       "avatarUrl": "",
@@ -7109,7 +7160,7 @@
         "Technical Complexity (40/100): Complex PR: chore(usage-reports): Optimizations for usage reports aggregator (8 files, 414 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership. Scores for these dimensions may not reflect true impact due to limited data."
+        "Lower confidence in: Code Ownership — limited data for these dimensions."
       ],
       "rank": 29,
       "avatarUrl": "",
@@ -7356,7 +7407,9 @@
         "Code Review Quality (35/100): Total reviews given: 16 (4 approved, 0 changes requested, 12 commented)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (13% reduction): 3 of 12 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight; 4 of 16 reviews are generic (APPROVED with <5 words): 25% penalty weight; Total anti-gaming penalty: 13% reduction applied to dimension scores"
+        "3 of 12 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight",
+        "4 of 16 reviews are generic (APPROVED with <5 words): 25% penalty weight",
+        "Total anti-gaming penalty: 13% reduction applied to dimension scores"
       ],
       "rank": 30,
       "avatarUrl": "",
@@ -7596,7 +7649,10 @@
         "Collaboration (46/100): Collaborated with 8 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership. Scores for these dimensions may not reflect true impact due to limited data."
+        "2 of 6 reviews are generic (APPROVED with <5 words): 33% penalty weight",
+        "Total anti-gaming penalty: 7% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership — limited data for these dimensions.",
+        "Overall confidence is 48%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 31,
       "avatarUrl": "",
@@ -7843,7 +7899,9 @@
         "Collaboration (42/100): Collaborated with 27 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (16% reduction): 1 of 12 PRs are tiny changes (<=10 lines, <=2 files): 8% penalty weight; 13 of 20 reviews are generic (APPROVED with <5 words): 65% penalty weight; Total anti-gaming penalty: 16% reduction applied to dimension scores"
+        "1 of 12 PRs are tiny changes (<=10 lines, <=2 files): 8% penalty weight",
+        "13 of 20 reviews are generic (APPROVED with <5 words): 65% penalty weight",
+        "Total anti-gaming penalty: 16% reduction applied to dimension scores"
       ],
       "rank": 32,
       "avatarUrl": "",
@@ -8089,7 +8147,8 @@
         "Collaboration (44/100): Collaborated with 15 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (13% reduction): 7 of 11 reviews are generic (APPROVED with <5 words): 64% penalty weight; Total anti-gaming penalty: 13% reduction applied to dimension scores"
+        "7 of 11 reviews are generic (APPROVED with <5 words): 64% penalty weight",
+        "Total anti-gaming penalty: 13% reduction applied to dimension scores"
       ],
       "rank": 33,
       "avatarUrl": "",
@@ -8336,7 +8395,9 @@
         "Technical Complexity (42/100): Complex PR: feat(sql-editor): auto chart type (take 2) (15 files, 701 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (19% reduction): 1 of 17 PRs are tiny changes (<=10 lines, <=2 files): 6% penalty weight; 6 of 7 reviews are generic (APPROVED with <5 words): 86% penalty weight; Total anti-gaming penalty: 19% reduction applied to dimension scores"
+        "1 of 17 PRs are tiny changes (<=10 lines, <=2 files): 6% penalty weight",
+        "6 of 7 reviews are generic (APPROVED with <5 words): 86% penalty weight",
+        "Total anti-gaming penalty: 19% reduction applied to dimension scores"
       ],
       "rank": 34,
       "avatarUrl": "",
@@ -8582,7 +8643,8 @@
         "Technical Complexity (41/100): Complex PR: feat(onboarding): allow multiple product selection experiment (8 files, 823 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (12% reduction): 5 of 13 PRs are tiny changes (<=10 lines, <=2 files): 38% penalty weight; Total anti-gaming penalty: 12% reduction applied to dimension scores"
+        "5 of 13 PRs are tiny changes (<=10 lines, <=2 files): 38% penalty weight",
+        "Total anti-gaming penalty: 12% reduction applied to dimension scores"
       ],
       "rank": 35,
       "avatarUrl": "",
@@ -8830,7 +8892,9 @@
         "Collaboration (32/100): Collaborated with 17 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (17% reduction): 4 of 20 PRs are tiny changes (<=10 lines, <=2 files): 20% penalty weight; 6 of 11 reviews are generic (APPROVED with <5 words): 55% penalty weight; Total anti-gaming penalty: 17% reduction applied to dimension scores"
+        "4 of 20 PRs are tiny changes (<=10 lines, <=2 files): 20% penalty weight",
+        "6 of 11 reviews are generic (APPROVED with <5 words): 55% penalty weight",
+        "Total anti-gaming penalty: 17% reduction applied to dimension scores"
       ],
       "rank": 36,
       "avatarUrl": "",
@@ -9077,7 +9141,9 @@
         "Collaboration (43/100): Collaborated with 26 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (14% reduction): 2 of 12 PRs are tiny changes (<=10 lines, <=2 files): 17% penalty weight; 16 of 35 reviews are generic (APPROVED with <5 words): 46% penalty weight; Total anti-gaming penalty: 14% reduction applied to dimension scores"
+        "2 of 12 PRs are tiny changes (<=10 lines, <=2 files): 17% penalty weight",
+        "16 of 35 reviews are generic (APPROVED with <5 words): 46% penalty weight",
+        "Total anti-gaming penalty: 14% reduction applied to dimension scores"
       ],
       "rank": 37,
       "avatarUrl": "",
@@ -9325,7 +9391,9 @@
         "Technical Complexity (36/100): Complex PR: feat(replay-vision): add CRUD API for lenses and observations (24 files, 1994 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (20% reduction): 5 of 18 PRs are tiny changes (<=10 lines, <=2 files): 28% penalty weight; 4 of 7 reviews are generic (APPROVED with <5 words): 57% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores"
+        "5 of 18 PRs are tiny changes (<=10 lines, <=2 files): 28% penalty weight",
+        "4 of 7 reviews are generic (APPROVED with <5 words): 57% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores"
       ],
       "rank": 38,
       "avatarUrl": "",
@@ -9573,7 +9641,9 @@
         "Technical Complexity (38/100): Complex PR: feat(dashboard): new empty state when no dashboards are present (36 files, 881 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (13% reduction): 3 of 16 PRs are tiny changes (<=10 lines, <=2 files): 19% penalty weight; 3 of 8 reviews are generic (APPROVED with <5 words): 38% penalty weight; Total anti-gaming penalty: 13% reduction applied to dimension scores"
+        "3 of 16 PRs are tiny changes (<=10 lines, <=2 files): 19% penalty weight",
+        "3 of 8 reviews are generic (APPROVED with <5 words): 38% penalty weight",
+        "Total anti-gaming penalty: 13% reduction applied to dimension scores"
       ],
       "rank": 39,
       "avatarUrl": "",
@@ -9820,7 +9890,9 @@
         "Collaboration (42/100): Collaborated with 32 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (16% reduction): 1 of 8 PRs are tiny changes (<=10 lines, <=2 files): 13% penalty weight; 25 of 41 reviews are generic (APPROVED with <5 words): 61% penalty weight; Total anti-gaming penalty: 16% reduction applied to dimension scores"
+        "1 of 8 PRs are tiny changes (<=10 lines, <=2 files): 13% penalty weight",
+        "25 of 41 reviews are generic (APPROVED with <5 words): 61% penalty weight",
+        "Total anti-gaming penalty: 16% reduction applied to dimension scores"
       ],
       "rank": 40,
       "avatarUrl": "",
@@ -10069,7 +10141,9 @@
         "Technical Complexity (34/100): Complex PR: feat: move ingestion recordings to own server (17 files, 798 lines)"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "1 of 9 PRs are tiny changes (<=10 lines, <=2 files): 11% penalty weight",
+        "2 of 8 reviews are generic (APPROVED with <5 words): 25% penalty weight",
+        "Total anti-gaming penalty: 8% reduction applied to dimension scores"
       ],
       "rank": 41,
       "avatarUrl": "",
@@ -10295,7 +10369,8 @@
         "Technical Complexity (44/100): Complex PR: feat(ml/replay): More features for sampling model - migrations (4 files, 476 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Review Quality, Code Ownership. Scores for these dimensions may not reflect true impact due to limited data."
+        "Lower confidence in: Code Review Quality, Code Ownership — limited data for these dimensions.",
+        "Overall confidence is 46%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 42,
       "avatarUrl": "",
@@ -10542,7 +10617,9 @@
         "Collaboration (43/100): Collaborated with 15 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (13% reduction): 1 of 9 PRs are tiny changes (<=10 lines, <=2 files): 11% penalty weight; 7 of 14 reviews are generic (APPROVED with <5 words): 50% penalty weight; Total anti-gaming penalty: 13% reduction applied to dimension scores"
+        "1 of 9 PRs are tiny changes (<=10 lines, <=2 files): 11% penalty weight",
+        "7 of 14 reviews are generic (APPROVED with <5 words): 50% penalty weight",
+        "Total anti-gaming penalty: 13% reduction applied to dimension scores"
       ],
       "rank": 43,
       "avatarUrl": "",
@@ -10789,7 +10866,9 @@
         "Collaboration (40/100): Collaborated with 21 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (21% reduction): 2 of 14 PRs are tiny changes (<=10 lines, <=2 files): 14% penalty weight; 13 of 16 reviews are generic (APPROVED with <5 words): 81% penalty weight; Total anti-gaming penalty: 21% reduction applied to dimension scores"
+        "2 of 14 PRs are tiny changes (<=10 lines, <=2 files): 14% penalty weight",
+        "13 of 16 reviews are generic (APPROVED with <5 words): 81% penalty weight",
+        "Total anti-gaming penalty: 21% reduction applied to dimension scores"
       ],
       "rank": 44,
       "avatarUrl": "",
@@ -11036,7 +11115,8 @@
         "Code Delivery (41/100): Merged PR: fix(data-table): sort by aliased SQL expression columns (130 lines, 3 files)"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "1 of 6 reviews are generic (APPROVED with <5 words): 17% penalty weight",
+        "Total anti-gaming penalty: 3% reduction applied to dimension scores"
       ],
       "rank": 45,
       "avatarUrl": "",
@@ -11258,8 +11338,10 @@
         "Technical Complexity (41/100): Complex PR: feat(platform-features): expose user home settings via MCP (12 files, 837 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Review Quality. Scores for these dimensions may not reflect true impact due to limited data.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "8 of 26 PRs are tiny changes (<=10 lines, <=2 files): 31% penalty weight",
+        "Total anti-gaming penalty: 9% reduction applied to dimension scores",
+        "Lower confidence in: Code Review Quality — limited data for these dimensions.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 46,
       "avatarUrl": "",
@@ -11506,7 +11588,9 @@
         "Collaboration (41/100): Collaborated with 12 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (18% reduction): 3 of 13 PRs are tiny changes (<=10 lines, <=2 files): 23% penalty weight; 4 of 7 reviews are generic (APPROVED with <5 words): 57% penalty weight; Total anti-gaming penalty: 18% reduction applied to dimension scores"
+        "3 of 13 PRs are tiny changes (<=10 lines, <=2 files): 23% penalty weight",
+        "4 of 7 reviews are generic (APPROVED with <5 words): 57% penalty weight",
+        "Total anti-gaming penalty: 18% reduction applied to dimension scores"
       ],
       "rank": 47,
       "avatarUrl": "",
@@ -11749,7 +11833,10 @@
         "Technical Complexity (33/100): Complex PR: feat(batch-exports): add History tab with detailed activity descriptions (11 files, 949 lines)"
       ],
       "caveats": [
-        "Low confidence in: Collaboration. Scores for these dimensions may not reflect true impact due to limited data."
+        "1 of 8 PRs are tiny changes (<=10 lines, <=2 files): 13% penalty weight",
+        "1 of 8 reviews are generic (APPROVED with <5 words): 13% penalty weight",
+        "Total anti-gaming penalty: 6% reduction applied to dimension scores",
+        "Lower confidence in: Collaboration — limited data for these dimensions."
       ],
       "rank": 48,
       "avatarUrl": "",
@@ -11999,7 +12086,9 @@
         "Code Review Quality (35/100): Total reviews given: 13 (2 approved, 0 changes requested, 11 commented)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (11% reduction): 2 of 8 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight; 2 of 13 reviews are generic (APPROVED with <5 words): 15% penalty weight; Total anti-gaming penalty: 11% reduction applied to dimension scores"
+        "2 of 8 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight",
+        "2 of 13 reviews are generic (APPROVED with <5 words): 15% penalty weight",
+        "Total anti-gaming penalty: 11% reduction applied to dimension scores"
       ],
       "rank": 49,
       "avatarUrl": "",
@@ -12246,7 +12335,9 @@
         "Code Delivery (34/100): Merged PR: fix(devex): restore tailwind watch in start-vite (428 lines, 4 files)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (32% reduction): 5 of 11 PRs are tiny changes (<=10 lines, <=2 files): 45% penalty weight; 14 of 15 reviews are generic (APPROVED with <5 words): 93% penalty weight; Total anti-gaming penalty: 32% reduction applied to dimension scores"
+        "5 of 11 PRs are tiny changes (<=10 lines, <=2 files): 45% penalty weight",
+        "14 of 15 reviews are generic (APPROVED with <5 words): 93% penalty weight",
+        "Total anti-gaming penalty: 32% reduction applied to dimension scores"
       ],
       "rank": 50,
       "avatarUrl": "",
@@ -12493,7 +12584,9 @@
         "Technical Complexity (40/100): Complex PR: feat(tracing): add trace spans aggregation query and API (14 files, 2247 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (19% reduction): 2 of 7 PRs are tiny changes (<=10 lines, <=2 files): 29% penalty weight; 2 of 4 reviews are generic (APPROVED with <5 words): 50% penalty weight; Total anti-gaming penalty: 19% reduction applied to dimension scores"
+        "2 of 7 PRs are tiny changes (<=10 lines, <=2 files): 29% penalty weight",
+        "2 of 4 reviews are generic (APPROVED with <5 words): 50% penalty weight",
+        "Total anti-gaming penalty: 19% reduction applied to dimension scores"
       ],
       "rank": 51,
       "avatarUrl": "",
@@ -12734,8 +12827,11 @@
         "Collaboration (41/100): Collaborated with 12 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (18% reduction): 1 of 7 PRs are tiny changes (<=10 lines, <=2 files): 14% penalty weight; 7 of 10 reviews are generic (APPROVED with <5 words): 70% penalty weight; Total anti-gaming penalty: 18% reduction applied to dimension scores"
+        "1 of 7 PRs are tiny changes (<=10 lines, <=2 files): 14% penalty weight",
+        "7 of 10 reviews are generic (APPROVED with <5 words): 70% penalty weight",
+        "Total anti-gaming penalty: 18% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership — limited data for these dimensions.",
+        "Overall confidence is 49%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 52,
       "avatarUrl": "",
@@ -12969,8 +13065,11 @@
         "Code Delivery (37/100): Merged PR: feat(data-deletion): refactor Person bulk_delete and make code usable in other places (442 lines, 5 files)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 3 of 7 PRs are tiny changes (<=10 lines, <=2 files): 43% penalty weight; 6 of 17 reviews are generic (APPROVED with <5 words): 35% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores"
+        "3 of 7 PRs are tiny changes (<=10 lines, <=2 files): 43% penalty weight",
+        "6 of 17 reviews are generic (APPROVED with <5 words): 35% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 43%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 53,
       "avatarUrl": "",
@@ -13217,7 +13316,8 @@
         "Technical Complexity (34/100): Complex PR: chore(web-analytics): Refactor WA digest orchestration (8 files, 1161 lines)"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (13% reduction): 2 of 3 reviews are generic (APPROVED with <5 words): 67% penalty weight; Total anti-gaming penalty: 13% reduction applied to dimension scores"
+        "2 of 3 reviews are generic (APPROVED with <5 words): 67% penalty weight",
+        "Total anti-gaming penalty: 13% reduction applied to dimension scores"
       ],
       "rank": 54,
       "avatarUrl": "",
@@ -13464,7 +13564,9 @@
         "Collaboration (42/100): Collaborated with 12 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (17% reduction): 1 of 5 PRs are tiny changes (<=10 lines, <=2 files): 20% penalty weight; 6 of 11 reviews are generic (APPROVED with <5 words): 55% penalty weight; Total anti-gaming penalty: 17% reduction applied to dimension scores"
+        "1 of 5 PRs are tiny changes (<=10 lines, <=2 files): 20% penalty weight",
+        "6 of 11 reviews are generic (APPROVED with <5 words): 55% penalty weight",
+        "Total anti-gaming penalty: 17% reduction applied to dimension scores"
       ],
       "rank": 55,
       "avatarUrl": "",
@@ -13710,7 +13812,8 @@
         "Collaboration (36/100): Collaborated with 15 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (14% reduction): 5 of 7 reviews are generic (APPROVED with <5 words): 71% penalty weight; Total anti-gaming penalty: 14% reduction applied to dimension scores"
+        "5 of 7 reviews are generic (APPROVED with <5 words): 71% penalty weight",
+        "Total anti-gaming penalty: 14% reduction applied to dimension scores"
       ],
       "rank": 56,
       "avatarUrl": "",
@@ -13957,7 +14060,8 @@
         "Technical Complexity (42/100): Complex PR: feat(session-replay): allow cancelling in-flight session summaries (8 files, 720 lines)"
       ],
       "caveats": [
-        "No significant caveats. Scores are based on sufficient data with no major penalties detected."
+        "2 of 4 reviews are generic (APPROVED with <5 words): 50% penalty weight",
+        "Total anti-gaming penalty: 10% reduction applied to dimension scores"
       ],
       "rank": 57,
       "avatarUrl": "",
@@ -14186,8 +14290,11 @@
         "Code Review Quality (39/100): APPROVED review with 46 words on PR #52724"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (16% reduction): 2 of 8 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight; 8 of 19 reviews are generic (APPROVED with <5 words): 42% penalty weight; Total anti-gaming penalty: 16% reduction applied to dimension scores"
+        "2 of 8 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight",
+        "8 of 19 reviews are generic (APPROVED with <5 words): 42% penalty weight",
+        "Total anti-gaming penalty: 16% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 42%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 58,
       "avatarUrl": "",
@@ -14425,8 +14532,10 @@
         "Code Delivery (40/100): Merged PR: fix(cdp): coerce non-UUID personId to null in cyclotron-v2 schema (120 lines, 3 files)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 1 of 7 PRs are tiny changes (<=10 lines, <=2 files): 14% penalty weight; 8 of 10 reviews are generic (APPROVED with <5 words): 80% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores"
+        "1 of 7 PRs are tiny changes (<=10 lines, <=2 files): 14% penalty weight",
+        "8 of 10 reviews are generic (APPROVED with <5 words): 80% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership — limited data for these dimensions."
       ],
       "rank": 59,
       "avatarUrl": "",
@@ -14632,8 +14741,9 @@
         "Technical Complexity (40/100): Complex PR: fix(ducklake): use org config when staging delta snapshots (6 files, 373 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Review Quality, Code Ownership. Scores for these dimensions may not reflect true impact due to limited data.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "Lower confidence in: Code Review Quality, Code Ownership — limited data for these dimensions.",
+        "Overall confidence is 46%. This score is based on limited activity — treat as preliminary.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 60,
       "avatarUrl": "",
@@ -14861,8 +14971,11 @@
         "Collaboration (37/100): Collaborated with 7 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (19% reduction): 1 of 6 PRs are tiny changes (<=10 lines, <=2 files): 17% penalty weight; 5 of 7 reviews are generic (APPROVED with <5 words): 71% penalty weight; Total anti-gaming penalty: 19% reduction applied to dimension scores"
+        "1 of 6 PRs are tiny changes (<=10 lines, <=2 files): 17% penalty weight",
+        "5 of 7 reviews are generic (APPROVED with <5 words): 71% penalty weight",
+        "Total anti-gaming penalty: 19% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 41%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 61,
       "avatarUrl": "",
@@ -15090,8 +15203,11 @@
         "Code Delivery (37/100): Merged PR: perf(flags): short-circuit array exact match in property_matching (58 lines, 1 files)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (13% reduction): 8 of 12 reviews are generic (APPROVED with <5 words): 67% penalty weight; Total anti-gaming penalty: 13% reduction applied to dimension scores"
+        "8 of 12 reviews are generic (APPROVED with <5 words): 67% penalty weight",
+        "Total anti-gaming penalty: 13% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 43%. This score is based on limited activity — treat as preliminary.",
+        "All work is in a single directory (rust/feature-flags). Breadth of ownership score may be limited."
       ],
       "rank": 62,
       "avatarUrl": "",
@@ -15335,7 +15451,9 @@
         "Collaboration (39/100): Collaborated with 9 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (23% reduction): 1 of 5 PRs are tiny changes (<=10 lines, <=2 files): 20% penalty weight; 5 of 6 reviews are generic (APPROVED with <5 words): 83% penalty weight; Total anti-gaming penalty: 23% reduction applied to dimension scores"
+        "1 of 5 PRs are tiny changes (<=10 lines, <=2 files): 20% penalty weight",
+        "5 of 6 reviews are generic (APPROVED with <5 words): 83% penalty weight",
+        "Total anti-gaming penalty: 23% reduction applied to dimension scores"
       ],
       "rank": 63,
       "avatarUrl": "",
@@ -15570,8 +15688,11 @@
         "Collaboration (34/100): Collaborated with 9 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (24% reduction): 2 of 7 PRs are tiny changes (<=10 lines, <=2 files): 29% penalty weight; 3 of 4 reviews are generic (APPROVED with <5 words): 75% penalty weight; Total anti-gaming penalty: 24% reduction applied to dimension scores"
+        "2 of 7 PRs are tiny changes (<=10 lines, <=2 files): 29% penalty weight",
+        "3 of 4 reviews are generic (APPROVED with <5 words): 75% penalty weight",
+        "Total anti-gaming penalty: 24% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership — limited data for these dimensions.",
+        "Overall confidence is 48%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 64,
       "avatarUrl": "",
@@ -15791,9 +15912,10 @@
         "Technical Complexity (32/100): Complex PR: fix(test): Pin prefilter state in test (2 files, 532 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Review Quality. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (19% reduction): 15 of 24 PRs are tiny changes (<=10 lines, <=2 files): 63% penalty weight; Total anti-gaming penalty: 19% reduction applied to dimension scores",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "15 of 24 PRs are tiny changes (<=10 lines, <=2 files): 63% penalty weight",
+        "Total anti-gaming penalty: 19% reduction applied to dimension scores",
+        "Lower confidence in: Code Review Quality — limited data for these dimensions.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 65,
       "avatarUrl": "",
@@ -16029,8 +16151,11 @@
         "Collaboration (31/100): Collaborated with 7 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (22% reduction): 2 of 6 PRs are tiny changes (<=10 lines, <=2 files): 33% penalty weight; 3 of 5 reviews are generic (APPROVED with <5 words): 60% penalty weight; Total anti-gaming penalty: 22% reduction applied to dimension scores"
+        "2 of 6 PRs are tiny changes (<=10 lines, <=2 files): 33% penalty weight",
+        "3 of 5 reviews are generic (APPROVED with <5 words): 60% penalty weight",
+        "Total anti-gaming penalty: 22% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership — limited data for these dimensions.",
+        "Overall confidence is 47%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 66,
       "avatarUrl": "",
@@ -16241,7 +16366,11 @@
         "Technical Complexity (25/100): Complex PR: chore(error-tracking): use base server (11 files, 335 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data."
+        "1 of 5 PRs are tiny changes (<=10 lines, <=2 files): 20% penalty weight",
+        "3 of 17 reviews are generic (APPROVED with <5 words): 18% penalty weight",
+        "Total anti-gaming penalty: 10% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 41%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 67,
       "avatarUrl": "",
@@ -16477,8 +16606,10 @@
         "Code Ownership (34/100): Primary directory: ee/ (2 file touches across 5 PRs)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (18% reduction): 7 of 8 reviews are generic (APPROVED with <5 words): 88% penalty weight; Total anti-gaming penalty: 18% reduction applied to dimension scores"
+        "7 of 8 reviews are generic (APPROVED with <5 words): 88% penalty weight",
+        "Total anti-gaming penalty: 18% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership — limited data for these dimensions.",
+        "Overall confidence is 48%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 68,
       "avatarUrl": "",
@@ -16722,7 +16853,9 @@
         "Collaboration (33/100): Collaborated with 15 unique engineers"
       ],
       "caveats": [
-        "Anti-gaming penalty applied (29% reduction): 5 of 11 PRs are tiny changes (<=10 lines, <=2 files): 45% penalty weight; 7 of 9 reviews are generic (APPROVED with <5 words): 78% penalty weight; Total anti-gaming penalty: 29% reduction applied to dimension scores"
+        "5 of 11 PRs are tiny changes (<=10 lines, <=2 files): 45% penalty weight",
+        "7 of 9 reviews are generic (APPROVED with <5 words): 78% penalty weight",
+        "Total anti-gaming penalty: 29% reduction applied to dimension scores"
       ],
       "rank": 69,
       "avatarUrl": "",
@@ -16936,10 +17069,12 @@
         "Collaboration (41/100): Collaborated with 9 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (17% reduction): 6 of 7 reviews are generic (APPROVED with <5 words): 86% penalty weight; Total anti-gaming penalty: 17% reduction applied to dimension scores",
-        "Overall confidence is low (32%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 2 merged PRs found. Scores become more reliable with 10+ PRs."
+        "6 of 7 reviews are generic (APPROVED with <5 words): 86% penalty weight",
+        "Total anti-gaming penalty: 17% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 32%. This score is based on limited activity — treat as preliminary.",
+        "Only 2 merged PRs in this period. Scores become more reliable with more contributions.",
+        "All work is in a single directory (products/llm_analytics). Breadth of ownership score may be limited."
       ],
       "rank": 70,
       "avatarUrl": "",
@@ -17171,8 +17306,12 @@
         "Code Delivery (34/100): Merged PR: feat(sig): move to parallel grouping (905 lines, 3 files)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (28% reduction): 1 of 4 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight; 4 of 4 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 28% reduction applied to dimension scores"
+        "1 of 4 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight",
+        "4 of 4 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 28% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership — limited data for these dimensions.",
+        "Overall confidence is 46%. This score is based on limited activity — treat as preliminary.",
+        "All work is in a single directory (products/signals). Breadth of ownership score may be limited."
       ],
       "rank": 71,
       "avatarUrl": "",
@@ -17411,8 +17550,11 @@
         "Collaboration (29/100): Collaborated with 8 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (25% reduction): 1 of 6 PRs are tiny changes (<=10 lines, <=2 files): 17% penalty weight; 3 of 3 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 25% reduction applied to dimension scores"
+        "1 of 6 PRs are tiny changes (<=10 lines, <=2 files): 17% penalty weight",
+        "3 of 3 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 25% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership — limited data for these dimensions.",
+        "Overall confidence is 48%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 72,
       "avatarUrl": "",
@@ -17628,8 +17770,11 @@
         "Technical Complexity (35/100): Complex PR: fix(llma): prefer $ai_trace event distinct_id in trace queries (7 files, 144 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Review Quality, Code Ownership. Scores for these dimensions may not reflect true impact due to limited data.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "1 of 4 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight",
+        "Total anti-gaming penalty: 8% reduction applied to dimension scores",
+        "Lower confidence in: Code Review Quality, Code Ownership — limited data for these dimensions.",
+        "Overall confidence is 42%. This score is based on limited activity — treat as preliminary.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 73,
       "avatarUrl": "",
@@ -17864,8 +18009,11 @@
         "Collaboration (29/100): Collaborated with 6 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (32% reduction): 2 of 5 PRs are tiny changes (<=10 lines, <=2 files): 40% penalty weight; 4 of 4 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 32% reduction applied to dimension scores"
+        "2 of 5 PRs are tiny changes (<=10 lines, <=2 files): 40% penalty weight",
+        "4 of 4 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 32% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 40%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 74,
       "avatarUrl": "",
@@ -18075,8 +18223,10 @@
         "Code Review Quality (23/100): Total reviews given: 20 (20 approved, 0 changes requested, 0 commented)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (19% reduction): 19 of 20 reviews are generic (APPROVED with <5 words): 95% penalty weight; Total anti-gaming penalty: 19% reduction applied to dimension scores"
+        "19 of 20 reviews are generic (APPROVED with <5 words): 95% penalty weight",
+        "Total anti-gaming penalty: 19% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 41%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 75,
       "avatarUrl": "",
@@ -18302,9 +18452,12 @@
         "Collaboration (29/100): Reciprocal collaboration with frankh"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (22% reduction): 3 of 6 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight; 1 of 3 reviews are generic (APPROVED with <5 words): 33% penalty weight; Total anti-gaming penalty: 22% reduction applied to dimension scores",
-        "Overall confidence is low (40%). Consider this score preliminary -- more data will improve accuracy."
+        "3 of 6 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight",
+        "1 of 3 reviews are generic (APPROVED with <5 words): 33% penalty weight",
+        "Total anti-gaming penalty: 22% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 40%. This score is based on limited activity — treat as preliminary.",
+        "All work is in a single directory (products/logs). Breadth of ownership score may be limited."
       ],
       "rank": 76,
       "avatarUrl": "",
@@ -18514,8 +18667,11 @@
         "Technical Complexity (26/100): Complex PR: feat(replay): make saved filter name and filter event editable (3 files, 172 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (23% reduction): 2 of 6 PRs are tiny changes (<=10 lines, <=2 files): 33% penalty weight; 10 of 16 reviews are generic (APPROVED with <5 words): 63% penalty weight; Total anti-gaming penalty: 22% reduction applied to dimension scores"
+        "2 of 6 PRs are tiny changes (<=10 lines, <=2 files): 33% penalty weight",
+        "10 of 16 reviews are generic (APPROVED with <5 words): 63% penalty weight",
+        "Total anti-gaming penalty: 22% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 41%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 77,
       "avatarUrl": "",
@@ -18678,9 +18834,9 @@
         "Code Review Quality (20/100): Rubber stamp fraction: 0 of 1 reviews are APPROVED with <5 words"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 78,
       "avatarUrl": "",
@@ -18885,9 +19041,11 @@
         "Technical Complexity (25/100): Complex PR: feat(billing): add heartbeat progress and stats to quota limiting workflow (4 files, 135 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (14% reduction): 1 of 3 PRs are tiny changes (<=10 lines, <=2 files): 33% penalty weight; 2 of 11 reviews are generic (APPROVED with <5 words): 18% penalty weight; Total anti-gaming penalty: 14% reduction applied to dimension scores",
-        "Overall confidence is low (36%). Consider this score preliminary -- more data will improve accuracy."
+        "1 of 3 PRs are tiny changes (<=10 lines, <=2 files): 33% penalty weight",
+        "2 of 11 reviews are generic (APPROVED with <5 words): 18% penalty weight",
+        "Total anti-gaming penalty: 14% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 36%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 79,
       "avatarUrl": "",
@@ -19065,10 +19223,11 @@
         "Code Ownership (18/100): Conventional commit scopes: dashboards(1)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (16% reduction): 4 of 5 reviews are generic (APPROVED with <5 words): 80% penalty weight; Total anti-gaming penalty: 16% reduction applied to dimension scores",
-        "Overall confidence is low (29%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs."
+        "4 of 5 reviews are generic (APPROVED with <5 words): 80% penalty weight",
+        "Total anti-gaming penalty: 16% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 29%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 80,
       "avatarUrl": "",
@@ -19292,9 +19451,10 @@
         "Collaboration (30/100): Reciprocal collaboration with joshsny"
       ],
       "caveats": [
-        "Low confidence in: Code Review Quality, Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 2 of 2 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (35%). Consider this score preliminary -- more data will improve accuracy."
+        "2 of 2 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Review Quality, Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 35%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 81,
       "avatarUrl": "",
@@ -19533,8 +19693,11 @@
         "Code Delivery (26/100): Merged PR: chore(error-tracking): warn against broad MCP suppression rules (13 lines, 3 files)"
       ],
       "caveats": [
-        "Low confidence in: Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (30% reduction): 2 of 4 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight; 3 of 4 reviews are generic (APPROVED with <5 words): 75% penalty weight; Total anti-gaming penalty: 30% reduction applied to dimension scores"
+        "2 of 4 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight",
+        "3 of 4 reviews are generic (APPROVED with <5 words): 75% penalty weight",
+        "Total anti-gaming penalty: 30% reduction applied to dimension scores",
+        "Lower confidence in: Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 44%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 82,
       "avatarUrl": "",
@@ -19744,9 +19907,11 @@
         "Code Ownership (19/100): Conventional commit scopes: cymbal(1), error-tracking(1), err(1)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (21% reduction): 1 of 4 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight; 4 of 6 reviews are generic (APPROVED with <5 words): 67% penalty weight; Total anti-gaming penalty: 21% reduction applied to dimension scores",
-        "Overall confidence is low (39%). Consider this score preliminary -- more data will improve accuracy."
+        "1 of 4 PRs are tiny changes (<=10 lines, <=2 files): 25% penalty weight",
+        "4 of 6 reviews are generic (APPROVED with <5 words): 67% penalty weight",
+        "Total anti-gaming penalty: 21% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 39%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 83,
       "avatarUrl": "",
@@ -19899,10 +20064,10 @@
         "Code Ownership (22/100): Conventional commit scopes: billing(1)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 84,
       "avatarUrl": "",
@@ -20080,10 +20245,12 @@
         "Collaboration (25/100): Reciprocal collaboration with cvolzer3"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (30%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs."
+        "1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 30%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions.",
+        "All work is in a single directory (products/tasks). Breadth of ownership score may be limited."
       ],
       "rank": 85,
       "avatarUrl": "",
@@ -20310,9 +20477,12 @@
         "Code Delivery (26/100): Merged PR: chore(mcp): create in-process temporal server for sandboxed eval's temporal worker (100 lines, 1 files)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (32% reduction): 2 of 4 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight; 5 of 6 reviews are generic (APPROVED with <5 words): 83% penalty weight; Total anti-gaming penalty: 32% reduction applied to dimension scores",
-        "Overall confidence is low (35%). Consider this score preliminary -- more data will improve accuracy."
+        "2 of 4 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight",
+        "5 of 6 reviews are generic (APPROVED with <5 words): 83% penalty weight",
+        "Total anti-gaming penalty: 32% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 35%. This score is based on limited activity — treat as preliminary.",
+        "All work is in a single directory (ee/hogai). Breadth of ownership score may be limited."
       ],
       "rank": 86,
       "avatarUrl": "",
@@ -20506,10 +20676,11 @@
         "Collaboration (22/100): Collaborated with 9 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (14% reduction): 7 of 10 reviews are generic (APPROVED with <5 words): 70% penalty weight; Total anti-gaming penalty: 14% reduction applied to dimension scores",
-        "Overall confidence is low (31%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 2 merged PRs found. Scores become more reliable with 10+ PRs."
+        "7 of 10 reviews are generic (APPROVED with <5 words): 70% penalty weight",
+        "Total anti-gaming penalty: 14% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 31%. This score is based on limited activity — treat as preliminary.",
+        "Only 2 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 87,
       "avatarUrl": "",
@@ -20689,11 +20860,13 @@
         "Technical Complexity (29/100): Complex PR: fix(grouping): provide next available index to backfill deleted group types (2 files, 78 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (15% reduction): 1 of 2 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight; Total anti-gaming penalty: 15% reduction applied to dimension scores",
-        "Overall confidence is low (28%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 2 merged PRs found. Scores become more reliable with 10+ PRs.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "1 of 2 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight",
+        "Total anti-gaming penalty: 15% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 28%. This score is based on limited activity — treat as preliminary.",
+        "Only 2 merged PRs in this period. Scores become more reliable with more contributions.",
+        "No code reviews recorded — review contributions are not reflected in this score.",
+        "All work is in a single directory (frontend/src). Breadth of ownership score may be limited."
       ],
       "rank": 88,
       "avatarUrl": "",
@@ -20837,9 +21010,9 @@
         "Collaboration (25/100): Collaborated with 127 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 89,
       "avatarUrl": "",
@@ -20979,9 +21152,9 @@
         "Collaboration (25/100): Collaborated with 58 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 90,
       "avatarUrl": "",
@@ -21198,9 +21371,12 @@
         "Collaboration (23/100): Reciprocal collaboration with MarconLP"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (33% reduction): 2 of 3 PRs are tiny changes (<=10 lines, <=2 files): 67% penalty weight; 2 of 3 reviews are generic (APPROVED with <5 words): 67% penalty weight; Total anti-gaming penalty: 33% reduction applied to dimension scores",
-        "Overall confidence is low (36%). Consider this score preliminary -- more data will improve accuracy."
+        "2 of 3 PRs are tiny changes (<=10 lines, <=2 files): 67% penalty weight",
+        "2 of 3 reviews are generic (APPROVED with <5 words): 67% penalty weight",
+        "Total anti-gaming penalty: 33% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 36%. This score is based on limited activity — treat as preliminary.",
+        "All work is in a single directory (posthog/temporal). Breadth of ownership score may be limited."
       ],
       "rank": 91,
       "avatarUrl": "",
@@ -21393,10 +21569,11 @@
         "Collaboration (20/100): Collaborated with 9 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 9 of 9 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (29%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 2 merged PRs found. Scores become more reliable with 10+ PRs."
+        "9 of 9 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 29%. This score is based on limited activity — treat as preliminary.",
+        "Only 2 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 92,
       "avatarUrl": "",
@@ -21591,9 +21768,10 @@
         "Code Ownership (8/100): No conventional commit scopes found in PR titles"
       ],
       "caveats": [
-        "Low confidence in: Code Review Quality, Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (34%). Consider this score preliminary -- more data will improve accuracy."
+        "1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Review Quality, Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 34%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 93,
       "avatarUrl": "",
@@ -21733,9 +21911,9 @@
         "Collaboration (25/100): Collaborated with 48 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 94,
       "avatarUrl": "",
@@ -21940,9 +22118,11 @@
         "Code Ownership (17/100): Conventional commit scopes: dagster(4), duckling(2)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (24% reduction): 1 of 7 PRs are tiny changes (<=10 lines, <=2 files): 14% penalty weight; 3 of 3 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 24% reduction applied to dimension scores",
-        "Overall confidence is low (39%). Consider this score preliminary -- more data will improve accuracy."
+        "1 of 7 PRs are tiny changes (<=10 lines, <=2 files): 14% penalty weight",
+        "3 of 3 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 24% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 39%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 95,
       "avatarUrl": "",
@@ -22149,9 +22329,10 @@
         "Code Review Quality (9/100): APPROVED review with 3 words on PR #52571"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 3 of 3 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (39%). Consider this score preliminary -- more data will improve accuracy."
+        "3 of 3 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 39%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 96,
       "avatarUrl": "",
@@ -22300,10 +22481,10 @@
         "Code Ownership (22/100): Conventional commit scopes: feature-flags(1)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 97,
       "avatarUrl": "",
@@ -22503,10 +22684,11 @@
         "Technical Complexity (12/100): Complex PR: docs: document hogli detached mode in local dev and Coder workspaces guides (2 files, 30 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (15% reduction): 2 of 4 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight; Total anti-gaming penalty: 15% reduction applied to dimension scores",
-        "Overall confidence is low (31%). Consider this score preliminary -- more data will improve accuracy.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "2 of 4 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight",
+        "Total anti-gaming penalty: 15% reduction applied to dimension scores",
+        "Lower confidence in: Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 31%. This score is based on limited activity — treat as preliminary.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 98,
       "avatarUrl": "",
@@ -22703,9 +22885,11 @@
         "Code Ownership (16/100): Conventional commit scopes: mcp(1), integrations(1), onboarding(1)"
       ],
       "caveats": [
-        "Low confidence in: Code Review Quality, Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (31% reduction): 3 of 8 PRs are tiny changes (<=10 lines, <=2 files): 38% penalty weight; 1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 31% reduction applied to dimension scores",
-        "Overall confidence is low (34%). Consider this score preliminary -- more data will improve accuracy."
+        "3 of 8 PRs are tiny changes (<=10 lines, <=2 files): 38% penalty weight",
+        "1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 31% reduction applied to dimension scores",
+        "Lower confidence in: Code Review Quality, Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 34%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 99,
       "avatarUrl": "",
@@ -22914,9 +23098,11 @@
         "Technical Complexity (10/100): Complex PR: chore(llma): Update LLM costs (2 files, 307 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Review Quality, Code Ownership. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (50% reduction): 14 of 14 PRs appear automated (bot-authored, dependency bumps, auto-formatting): 100% penalty weight; Total anti-gaming penalty: 50% reduction applied to dimension scores",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "14 of 14 PRs appear automated (bot-authored, dependency bumps, auto-formatting): 100% penalty weight",
+        "Total anti-gaming penalty: 50% reduction applied to dimension scores",
+        "Lower confidence in: Code Review Quality, Code Ownership — limited data for these dimensions.",
+        "No code reviews recorded — review contributions are not reflected in this score.",
+        "All work is in a single directory (nodejs/src). Breadth of ownership score may be limited."
       ],
       "rank": 100,
       "avatarUrl": "",
@@ -23059,9 +23245,9 @@
         "Collaboration (25/100): Collaborated with 539 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 101,
       "avatarUrl": "",
@@ -23201,9 +23387,9 @@
         "Collaboration (25/100): Collaborated with 96 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 102,
       "avatarUrl": "",
@@ -23412,10 +23598,12 @@
         "Technical Complexity (22/100): Complex PR: feat: add back feature flag check for tasks access checks (3 files, 97 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (35% reduction): 1 of 2 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight; 1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 35% reduction applied to dimension scores",
-        "Overall confidence is low (35%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 2 merged PRs found. Scores become more reliable with 10+ PRs."
+        "1 of 2 PRs are tiny changes (<=10 lines, <=2 files): 50% penalty weight",
+        "1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 35% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 35%. This score is based on limited activity — treat as preliminary.",
+        "Only 2 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 103,
       "avatarUrl": "",
@@ -23595,10 +23783,11 @@
         "Code Review Quality (17/100): APPROVED review with 0 words on PR #58284"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 9 of 9 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (29%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs."
+        "9 of 9 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 29%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 104,
       "avatarUrl": "",
@@ -23803,9 +23992,11 @@
         "Code Ownership (14/100): Conventional commit scopes: replay(4)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (32% reduction): 2 of 5 PRs are tiny changes (<=10 lines, <=2 files): 40% penalty weight; 6 of 6 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 32% reduction applied to dimension scores",
-        "Overall confidence is low (39%). Consider this score preliminary -- more data will improve accuracy."
+        "2 of 5 PRs are tiny changes (<=10 lines, <=2 files): 40% penalty weight",
+        "6 of 6 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 32% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 39%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 105,
       "avatarUrl": "",
@@ -23977,10 +24168,11 @@
         "Code Ownership (18/100): Conventional commit scopes: remote-config(1)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 2 of 2 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs."
+        "2 of 2 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 106,
       "avatarUrl": "",
@@ -24146,11 +24338,12 @@
         "Technical Complexity (18/100): Complex PR: fix(web-vitals): ship web-vitals-with-attribution.js bundle to frontend/dist/ (2 files, 3 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (30% reduction): 1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight; Total anti-gaming penalty: 30% reduction applied to dimension scores",
-        "Overall confidence is low (30%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight",
+        "Total anti-gaming penalty: 30% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 30%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 107,
       "avatarUrl": "",
@@ -24303,10 +24496,10 @@
         "Technical Complexity (16/100): Complex PR: docs(surveys): add custom survey position to SDK feature parity table (2 files, 19 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 108,
       "avatarUrl": "",
@@ -24513,9 +24706,11 @@
         "Code Ownership (16/100): Conventional commit scopes: surveys(2), code(1), product tours(1)"
       ],
       "caveats": [
-        "Low confidence in: Code Ownership, Collaboration. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (32% reduction): 2 of 5 PRs are tiny changes (<=10 lines, <=2 files): 40% penalty weight; 3 of 3 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 32% reduction applied to dimension scores",
-        "Overall confidence is low (39%). Consider this score preliminary -- more data will improve accuracy."
+        "2 of 5 PRs are tiny changes (<=10 lines, <=2 files): 40% penalty weight",
+        "3 of 3 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 32% reduction applied to dimension scores",
+        "Lower confidence in: Code Ownership, Collaboration — limited data for these dimensions.",
+        "Overall confidence is 39%. This score is based on limited activity — treat as preliminary."
       ],
       "rank": 109,
       "avatarUrl": "",
@@ -24659,9 +24854,9 @@
         "Collaboration (24/100): Collaborated with 8 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 110,
       "avatarUrl": "",
@@ -24801,9 +24996,9 @@
         "Collaboration (25/100): Collaborated with 9 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 111,
       "avatarUrl": "",
@@ -24952,10 +25147,10 @@
         "Code Ownership (10/100): No conventional commit scopes found in PR titles"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 112,
       "avatarUrl": "",
@@ -25118,11 +25313,13 @@
         "Code Delivery (20/100): Merged PR: update demo video url in readme (2 lines, 1 files)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (30% reduction): 1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight; Total anti-gaming penalty: 30% reduction applied to dimension scores",
-        "Overall confidence is low (30%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight",
+        "Total anti-gaming penalty: 30% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 30%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions.",
+        "No code reviews recorded — review contributions are not reflected in this score.",
+        "All work is in a single directory (README.md). Breadth of ownership score may be limited."
       ],
       "rank": 113,
       "avatarUrl": "",
@@ -25304,10 +25501,11 @@
         "Code Ownership (8/100): No conventional commit scopes found in PR titles"
       ],
       "caveats": [
-        "Low confidence in: Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 2 of 3 PRs are tiny changes (<=10 lines, <=2 files): 67% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (29%). Consider this score preliminary -- more data will improve accuracy.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "2 of 3 PRs are tiny changes (<=10 lines, <=2 files): 67% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 29%. This score is based on limited activity — treat as preliminary.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 114,
       "avatarUrl": "",
@@ -25459,11 +25657,12 @@
         "Code Ownership (15/100): Conventional commit scopes: feature-flags(1)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (30% reduction): 1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight; Total anti-gaming penalty: 30% reduction applied to dimension scores",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight",
+        "Total anti-gaming penalty: 30% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 115,
       "avatarUrl": "",
@@ -25605,9 +25804,9 @@
         "Collaboration (18/100): Collaborated with 6 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (24%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 24%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 116,
       "avatarUrl": "",
@@ -25759,11 +25958,12 @@
         "Code Ownership (15/100): Conventional commit scopes: symbols(1)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (30% reduction): 1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight; Total anti-gaming penalty: 30% reduction applied to dimension scores",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight",
+        "Total anti-gaming penalty: 30% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 117,
       "avatarUrl": "",
@@ -25905,9 +26105,9 @@
         "Collaboration (6/100): Reviewed 10 PRs by other engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 118,
       "avatarUrl": "",
@@ -26059,11 +26259,12 @@
         "Code Ownership (7/100): No conventional commit scopes found in PR titles"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (30% reduction): 1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight; Total anti-gaming penalty: 30% reduction applied to dimension scores",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs.",
-        "No code reviews recorded. Review contributions are a key part of engineering impact."
+        "1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight",
+        "Total anti-gaming penalty: 30% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions.",
+        "No code reviews recorded — review contributions are not reflected in this score."
       ],
       "rank": 119,
       "avatarUrl": "",
@@ -26228,10 +26429,12 @@
         "Technical Complexity (5/100): Complex PR: chore(surveys): update version requirements for posthog-ios (1 files, 6 lines)"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (50% reduction): 1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight; 1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 50% reduction applied to dimension scores",
-        "Overall confidence is low (26%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 1 merged PRs found. Scores become more reliable with 10+ PRs."
+        "1 of 1 PRs are tiny changes (<=10 lines, <=2 files): 100% penalty weight",
+        "1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 50% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 26%. This score is based on limited activity — treat as preliminary.",
+        "Only 1 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 120,
       "avatarUrl": "",
@@ -26376,10 +26579,11 @@
         "Code Review Quality (20/100): APPROVED review with 0 words on PR #58338"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (18% reduction): 8 of 9 reviews are generic (APPROVED with <5 words): 89% penalty weight; Total anti-gaming penalty: 18% reduction applied to dimension scores",
-        "Overall confidence is low (24%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "8 of 9 reviews are generic (APPROVED with <5 words): 89% penalty weight",
+        "Total anti-gaming penalty: 18% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 24%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 121,
       "avatarUrl": "",
@@ -26512,9 +26716,9 @@
         "Code Review Quality (30/100): Rubber stamp fraction: 0 of 2 reviews are APPROVED with <5 words"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (21%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 21%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 122,
       "avatarUrl": "",
@@ -26641,9 +26845,9 @@
         "Code Review Quality (26/100): Rubber stamp fraction: 0 of 1 reviews are APPROVED with <5 words"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (21%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 21%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 123,
       "avatarUrl": "",
@@ -26770,9 +26974,9 @@
         "Code Review Quality (19/100): Rubber stamp fraction: 0 of 1 reviews are APPROVED with <5 words"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Overall confidence is low (21%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 21%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 124,
       "avatarUrl": "",
@@ -26915,10 +27119,11 @@
         "Code Review Quality (11/100): APPROVED review with 1 words on PR #56707"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 5 of 5 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (24%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "5 of 5 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 24%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 125,
       "avatarUrl": "",
@@ -27061,10 +27266,11 @@
         "Collaboration (5/100): Collaborated with 2 unique engineers"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (13% reduction): 2 of 3 reviews are generic (APPROVED with <5 words): 67% penalty weight; Total anti-gaming penalty: 13% reduction applied to dimension scores",
-        "Overall confidence is low (24%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "2 of 3 reviews are generic (APPROVED with <5 words): 67% penalty weight",
+        "Total anti-gaming penalty: 13% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 24%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 126,
       "avatarUrl": "",
@@ -27200,10 +27406,11 @@
         "Code Review Quality (7/100): APPROVED review with 0 words on PR #57967"
       ],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 2 of 2 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (21%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "2 of 2 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 21%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 127,
       "avatarUrl": "",
@@ -27331,10 +27538,11 @@
       "summary": "tpgilmore demonstrates consistent engineering contributions across multiple dimensions. Activity is spread across areas with Code Review Quality as the leading dimension (5/100).",
       "highlights": [],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (21%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 21%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 128,
       "avatarUrl": "",
@@ -27462,10 +27670,11 @@
       "summary": "eleftheriatrivyzaki demonstrates consistent engineering contributions across multiple dimensions. Activity is spread across areas with Code Review Quality as the leading dimension (5/100).",
       "highlights": [],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (21%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 21%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 129,
       "avatarUrl": "",
@@ -27593,10 +27802,11 @@
       "summary": "charlesvien demonstrates consistent engineering contributions across multiple dimensions. Activity is spread across areas with Code Review Quality as the leading dimension (5/100).",
       "highlights": [],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (21%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 21%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 130,
       "avatarUrl": "",
@@ -27724,10 +27934,11 @@
       "summary": "joethreepwood demonstrates consistent engineering contributions across multiple dimensions. Activity is spread across areas with Code Review Quality as the leading dimension (5/100).",
       "highlights": [],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (21%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 21%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 131,
       "avatarUrl": "",
@@ -27855,10 +28066,11 @@
       "summary": "danielxnj demonstrates consistent engineering contributions across multiple dimensions. Activity is spread across areas with Code Review Quality as the leading dimension (5/100).",
       "highlights": [],
       "caveats": [
-        "Low confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity. Scores for these dimensions may not reflect true impact due to limited data.",
-        "Anti-gaming penalty applied (20% reduction): 1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight; Total anti-gaming penalty: 20% reduction applied to dimension scores",
-        "Overall confidence is low (21%). Consider this score preliminary -- more data will improve accuracy.",
-        "Limited data: only 0 merged PRs found. Scores become more reliable with 10+ PRs."
+        "1 of 1 reviews are generic (APPROVED with <5 words): 100% penalty weight",
+        "Total anti-gaming penalty: 20% reduction applied to dimension scores",
+        "Lower confidence in: Code Delivery, Code Review Quality, Code Ownership, Collaboration, Technical Complexity — limited data for these dimensions.",
+        "Overall confidence is 21%. This score is based on limited activity — treat as preliminary.",
+        "Only 0 merged PRs in this period. Scores become more reliable with more contributions."
       ],
       "rank": 132,
       "avatarUrl": "",
@@ -27871,10 +28083,10 @@
   "metadata": {
     "repoName": "posthog",
     "repoOwner": "PostHog",
-    "fetchedAt": "2026-05-13T05:29:37.633Z",
+    "fetchedAt": "2026-05-13T07:15:10.533Z",
     "dateRange": {
-      "from": "2026-02-12T05:29:37.633Z",
-      "to": "2026-05-13T05:29:37.633Z"
+      "from": "2026-02-12T07:15:10.533Z",
+      "to": "2026-05-13T07:15:10.533Z"
     },
     "totalPRs": 1010,
     "totalReviewers": 115,

@@ -1,10 +1,10 @@
 {
   "repoOwner": "PostHog",
   "repoName": "posthog",
-  "fetchedAt": "2026-05-13T05:29:37.767Z",
+  "fetchedAt": "2026-05-13T07:15:10.694Z",
   "dateRange": {
-    "from": "2026-02-12T05:29:37.767Z",
-    "to": "2026-05-13T05:29:37.767Z"
+    "from": "2026-02-12T07:15:10.694Z",
+    "to": "2026-05-13T07:15:10.694Z"
   },
   "totalPRs": 1024,
   "totalEngineers": 132,

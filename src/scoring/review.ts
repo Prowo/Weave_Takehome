@@ -1,6 +1,14 @@
 import type { EngineerData, NormalizedReview } from '../types/normalized';
 import type { DimensionScore, EvidenceItem } from '../types/scoring';
 
+export const REVIEW_WEIGHTS = {
+  volume: 0.25,
+  substantiveness: 0.25,
+  stateEngagement: 0.20,
+  complexityEngagement: 0.15,
+  crossAuthorDiversity: 0.15,
+} as const;
+
 /**
  * Count words in a string. Returns the wordCount from the review if available.
  */
